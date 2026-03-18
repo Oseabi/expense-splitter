@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Splitter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="container">
+
+  <div class="header">
+  <div class="header-top-row">
+    <div class="header-badge">vO.M.S — open source</div>
+    <button id="theme-toggle" aria-label="Toggle theme">
+      <span class="theme-icon">☀️</span>
+    </button>
+  </div>
+  <h1>Expense <span>Splitter</span></h1>
+  <p class="subtitle">No more "you owe me from this braai" WhatsApp arguments.</p>
+</div>
+
+
+  <section class="add-people">
+        <h2>Step 1 — Add People</h2>
+        <div class="input-row">
+          <input type="text" id="person-input" placeholder="Enter a name" />
+          <button id="add-person-btn">Add</button>
+        </div>
+        <ul id="people-list"></ul>
+      </section>
+
+      <section class="add-expenses">
+        <h2>Step 2 — Add Expenses</h2>
+        <div class="input-row">
+          <input type="text" id="expense-desc" placeholder="What was it for?" />
+          <input type="number" id="expense-amount" placeholder="Amount (R)" />
+          <select id="expense-payer"></select>
+          <button id="add-expense-btn">Add</button>
+        </div>
+        <ul id="expenses-list"></ul>
+      </section>
+
+      <section class="results">
+        <h2>Step 3 — Split It</h2>
+        <button id="calculate-btn">Calculate Who Owes What</button>
+        <button id="reset-btn">Reset & Start Over</button>
+        <div id="results-output"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
