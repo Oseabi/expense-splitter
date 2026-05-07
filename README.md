@@ -1,4 +1,4 @@
-# 💸 Expense Splitter
+#  Expense Splitter
 
 > No more "you owe me from the braai" WhatsApp arguments.
 
@@ -6,7 +6,7 @@ A clean, modern web app that calculates exactly who owes who after group expense
 
 ---
 
-## 🔥 Why I built this
+#  Why I built this
 
 Every group trip or braai ends the same way — someone screenshots a calculator, someone disputes the maths, someone gets passive aggressive. I decided to fix this with code.
 
@@ -17,7 +17,7 @@ Every group trip or braai ends the same way — someone screenshots a calculator
 
 ---
 
-## ✨ Features
+# Features
 
 - Add unlimited people and expenses
 - Automatically calculates the fairest split
@@ -27,7 +27,7 @@ Every group trip or braai ends the same way — someone screenshots a calculator
 
 ---
 
-## 🛠️ Built with
+# Built with
 
 - Vanilla JavaScript — no frameworks, no libraries
 - HTML5 & CSS3
@@ -36,13 +36,13 @@ Every group trip or braai ends the same way — someone screenshots a calculator
 
 ---
 
-## 🚀 Live Demo
+# Live Demo
 
 [Click here to try it]([YOUR GITHUB PAGES LINK])
 
 ---
 
-## 🧠 What I learned
+# What I learned
 
 - DOM manipulation
 - Array methods (forEach, reduce, push, shift)
